@@ -1,0 +1,704 @@
+{
+  "case_studies": [
+    {
+      "Customer Name": "Campus France",
+      "Industry": "Higher Education / International Education Services",
+      "Challenge": "Need to create a dynamic, international community to foster exchange and create a training base; Training new joiners all year round with only one 100% face-to-face onboarding session per year; Long waiting times for new joiners (sometimes up to 11 months before face-to-face session); High costs related to classroom training and travel to each country",
+      "Solution": "Forums enable new managers to share best practices, respond quickly to questions and foster links between learners; Authoring tool creates short, interactive modules that engage the learner; Forums and collaborative functionalities facilitate remote integration",
+      "Results": "-9 months: Reduction in average waiting time between new employee onboarding (from 9 months to 0 days); -20%: Reduced time spent by managers/training teams answering questions during onboarding; 1/3: Of in-person training is now done asynchronously, significantly reducing travel expenses"
+    },
+    {
+      "Customer Name": "pi (3-14)",
+      "Industry": "Life Sciences Consulting",
+      "Challenge": "Lack of digital support throughout onboarding resulting in significant time spent by L&D and Business teams; Low attendance rate due to manual approach to planning & monitoring; Insufficient leveraging of internal experts; Performance gaps across consultants in both hard skills and soft skills",
+      "Solution": "Definition of robust decentralization process and use of co-authoring tool by internal experts; Use of Live Solution for effective preparation & monitoring of Blended training programs; Creation of blended onboarding program including digital and in-person check-ins",
+      "Results": ">3: Positive feedback by learners per month; 30: Internal experts involved in content creation process; 97%: Attendance rate"
+    },
+    {
+      "Customer Name": "Market Finance",
+      "Industry": "Financial Services / SME Financing",
+      "Challenge": "Time-consuming and manual process for monitoring learners' compliance training progress; Inefficient system for ensuring content is regularly updated in line with changing regulations; Not enough customized company-specific compliance content to maximize impact and relevance",
+      "Solution": "Co-authoring tool enables continuous updates to training content; Social feedback features allow for reactions and comments from learners; Intuitive UX enables easy training creation for non-training authors; Dashboard allows easy and automated monitoring of learner progress",
+      "Results": "12 days a year saved on training monitoring; >90%: Of company constantly engages with content, allowing for regular content updates; 94%: Average completion rate"
+    },
+    {
+      "Customer Name": "CNB (National Bar Council)",
+      "Industry": "Legal Education / Professional Training",
+      "Challenge": "Offer a base of transversal and shared skills to Lawyers and Student Lawyers; Reach more learners at same cost while meeting mobility needs; Strengthen learner communities to create more engagement",
+      "Solution": "Authoring tool guarantees collaboration between pedagogical experts in content creation and updates; Platform adapted to each school fosters emulation and peer sharing while respecting class structure; Forums and social reactions maintain connection between learners and instructors",
+      "Results": "+120%: Increase in completion rate in 3 years; x3: Learners trained between 2017 and 2020; x2: Number of courses created and distributed"
+    },
+    {
+      "Customer Name": "Casino Group",
+      "Industry": "Retail / Supermarket",
+      "Challenge": "Convert employees to digital learning who were not accustomed to digital tools and not inclined to train online; Distribute and quickly update training on: trades, Casino group culture, integration processes, best practices in stores; Technical constraints: no professional email addresses for learners, heterogeneous internet access levels",
+      "Solution": "Integration of content on the platform in 1 month; 1,000+ courses created and 1,500 modules published",
+      "Results": "10,000 people registered at project start, 40,000 people 3 years later; 82%: Annual completion rate; 82%: Annual success rate"
+    },
+    {
+      "Customer Name": "Bouchara Recordati",
+      "Industry": "Pharmaceutical / Healthcare",
+      "Challenge": "Tight deployment of mandatory regulatory training to 200 medical sales representatives; Legal challenges of certification and validation for representatives to keep their licenses; Limited resources: 1 trainer without prior e-learning experience to produce, track and administer training content autonomously",
+      "Solution": "Train all medical sales representatives and achieve 100% completion rate; Reach 80% success rate; Upskill 1 trainer to become capable of producing, tracking and administering training content autonomously",
+      "Results": "100%: Completion rate; 85%: Success rate; 767 training courses produced by 1 trainer (more than 7 courses per week); All licenses retained"
+    },
+    {
+      "Customer Name": "DPR Construction",
+      "Industry": "Construction",
+      "Challenge": "Not specified in detail (Quote-focused case study)",
+      "Solution": "Leveraging 360Learning's intuitive, social, and interactive experience",
+      "Results": "\"I've evaluated learning platforms for over 20 years... 360Learning is different because it was imagined with the learner and expert experience in mind from the very beginning.\" - Kristi Conlon, Global L&D Leader"
+    },
+    {
+      "Customer Name": "StarLeaf",
+      "Industry": "Video Conferencing & Collaboration Software",
+      "Challenge": "Ensure continuous learning by providing training quickly in blended manner to support rapidly evolving product; Onboard new employees in cost-effective & consistent manner; Develop decentralized approach to training development, leveraging internal expertise",
+      "Solution": "Co-authoring tool allows StarLeaf to build new training programs and keep them up to date; Use of pitch & video features to improve rollout of release notes; Social features (comments/interactions) create high engagement; Launch of global partner certification",
+      "Results": "80%: Of training delivered digitally, versus 0% before; 90k£: Annual savings on logistic costs alone for onboarding of 60 new joiners; x6: Increase of annual training frequency (from 6 to 36/year)"
+    },
+    {
+      "Customer Name": "SANHY Formation",
+      "Industry": "Food Safety Training / HACCP Training",
+      "Challenge": "Increased competition in standardized training demands pedagogical solutions that stand out; Challenge of preserving human connection during training with large volume of learners; Need to keep trainings compliant with government regulatory requirements for small organizations",
+      "Solution": "Collaborative features transform standard trainings into engaging and interactive ones; Assessment feature enables trainers to hold high expectations for knowledge and skill acquisition; Different tools, training blocks, and integrated external tools meet pedagogical needs",
+      "Results": "93%: Completion rate while increasing number of published programs; 50%: Increase in number of clients in 2020 (vs 2019); 99%: Customer satisfaction rate"
+    },
+    {
+      "Customer Name": "Leyton",
+      "Industry": "Business Consulting / Financial Performance",
+      "Challenge": "Enable employees to easily share expertise and best practices; Train salespeople on Leyton's offers, sales techniques and soft skills to maximize performance; Build robust training content catalog leveraging internal & external expertise, especially for new managers",
+      "Solution": "100 in-house experts use collaborative authoring tool to quickly create and update content; 334 courses created during first 12 months; Activation of Skillsday-integration for access to 35 courses with blended learning approach; Implementation of advanced Coaching solution for sales training",
+      "Results": "x8: Number of courses created per month without changing team size; 80%: Improved learner satisfaction; x2: Reduced onboarding time for new consultants; 85%: Completion rate with Skillsday courses"
+    },
+    {
+      "Customer Name": "Ingénieurs2000",
+      "Industry": "Engineering Education / Apprenticeship",
+      "Challenge": "Provide onboarding program for 500 new engineering tutors each year; Develop Collaborative Learning culture to motivate trainers, create content, and share best practices; Support trainers in training design to create digital and engaging courses for apprentices",
+      "Solution": "Authoring tool ensures content is updated regularly; Different formats, tools, and training bricks meet pedagogical needs of trainers; Virtual classes allow live answers to specific questions; Groups function as dedicated space for trainers to exchange and share practices",
+      "Results": "87%: Completion rate (11% increase in one year while quadrupling number of published courses); x3: Increase in number of learners trained through digital in 3 years; 100%: Trainers authorized to develop digital training"
+    },
+    {
+      "Customer Name": "Mitsubishi Electric",
+      "Industry": "Electrical & Electronic Products Manufacturing",
+      "Challenge": "Inability to keep up with increasing volume of customer training demands while maintaining high quality; Waiting lists as long as 12 months; Unnecessarily high training and travel costs due to 100% in-person approach; Carbon footprint concerns due to travel required for training",
+      "Solution": "Authoring tool allows quick digitization of existing content, moving from 100% in-person to 100% blended; Collaborative features (forums, interactions) facilitate learning programs and ensure high-quality service; Diverse training features (gamification, feedback loops) build engaging learning experience",
+      "Results": "65%: Reduction in training costs; 1/12: Reduction of training waiting list (from 1 year to 1 month); x7.5: Increase in capacity, now training 90 instead of 12 people a day; 99%: Customer satisfaction"
+    },
+    {
+      "Customer Name": "MNH",
+      "Industry": "Mutual Insurance / Healthcare",
+      "Challenge": "Introduce 800 employees to new digital tools for improved cost-efficient training; Reduce training costs; Increase training team autonomy; Reinforce participant learning through regular evaluations and certifications; Track training statistics (general and individual)",
+      "Solution": "Platform enables creation of both complex training programs and short courses for immediate needs; 20 trainers launched 350 blended training programs in 2 years",
+      "Results": "10,000 views on created courses; 800 training program participants; 50%: Decrease of training costs"
+    },
+    {
+      "Customer Name": "Aftral",
+      "Industry": "Transportation Training / Professional Education",
+      "Challenge": "Reduce time spent by training teams on administrative tasks; Create blended training courses to insert digital at heart of trainee's curriculum; Closely monitor training progress to ensure completion",
+      "Solution": "Automatic and manual reminders to follow groups and trainees individually; Blended-learning format (synchronous and asynchronous) for personalized learning experience; Exchanges on news feed and contextual forum to answer trainees' questions",
+      "Results": "x1.4: Better completion rate compared to benchmark of training organizations; 1,000: Monitored training sessions per month on average; 97%: Relevance score reflecting excellent adequacy between learner expectations and content"
+    },
+    {
+      "Customer Name": "BABOR Beauty Group",
+      "Industry": "Cosmetics / Beauty Products",
+      "Challenge": "Partners across 70 locations need real-time access to product knowledge; Heterogeneous learners with different knowledge levels and no fixed office workstation; Course creation very time-consuming",
+      "Solution": "Personalized mobile learning, accessible 24/7; Fast AI-supported course creation; High learner engagement thanks to collaborative, interactive training strategy",
+      "Results": "89%: Completion rate; 300: Courses created collaboratively in 6 months; 100%: Mobile access to all product trainings"
+    },
+    {
+      "Customer Name": "Michelin",
+      "Industry": "Automotive / Tire Manufacturing",
+      "Challenge": "Bring 25% of training online within two years; Complexity and low speed of content creation with previous LMS (Workday); Complexity to manage and update user-generated content; Low learner engagement; Decentralized organization: 43 business units within 171 countries, 10 languages",
+      "Solution": "Decentralize course creation to 14 separate learning teams with 95 learning coaches; Enable internal subject matter experts to share best practices at scale; 360Learning as complement to Workday HCM",
+      "Results": "1,800+ employees in 14 countries trained in 1 month vs. 12 months with previous LMS; -800%: Reduction in cost for deploying training project vs. initial budget with previous LMS; 14 local teams (95 authors) created 1,100 courses and 300 programs vs. 1 central employee previously; 100,000 employees trained on 360Learning"
+    },
+    {
+      "Customer Name": "CCCA BTP (Apprenticeship Training Centers)",
+      "Industry": "Construction / Apprenticeship Training",
+      "Challenge": "Provide innovative tools and training materials for both distance and face-to-face training; Meet various needs of individualization and personalization of training paths; Scope: 48,000 apprentices/learners across 118 training centers",
+      "Solution": "Integration and automation of information flows with training management tools (Ypareo); Accessibility on different devices (computer, tablet, smartphone); Massive deployment of simple and intuitive tools for all trainers to create and distribute online courses; Ergonomic and easy-to-access platform for all apprentices",
+      "Results": "[Not specified in detail in source material]"
+    },
+    {
+      "Customer Name": "Groupe CRIT",
+      "Industry": "Recruitment & Temporary Staffing",
+      "Challenge": "Difficulty offering same training to 2,000 employees due to geographical distance; Too much time lag between release of new internal tool and its training; Underutilization of internal talent in content creation and updating; (For temp workers): difficulty meeting client expectations for responsiveness, training couldn't be standardized or accelerated",
+      "Solution": "Authoring tool digitizes face-to-face training, making it accessible from anywhere; Rapid uploading of new content for more reactive deployment of new tools; Dynamic approach through \"reactions\" and comments for better engagement; Decentralization of learner management through platform groups; New competitive advantage: ability to provide already-trained temps",
+      "Results": "4 months: Reduction between tool launch and training deployment; 230: Courses created in 1 year; 97%: Of modules considered \"relevant\" by learners; 78%: Reduction of time allocated to training temporary workers; 2 FTE on average to train 650+ temps on 3 different projects"
+    },
+    {
+      "Customer Name": "AGPM Group",
+      "Industry": "Insurance",
+      "Challenge": "Increase number of training courses while optimizing costs; Accelerate skill development especially in customer relations; Standardize advisor onboarding programs; Standardize training content for partners to harmonize marketing practices; Respond to changing standards and regulations, ensure ongoing compliance",
+      "Solution": "Authoring tool ensures collaboration between training team and insurance experts; Groups on platform adapted to each learner type guarantee targeted content distribution; Close monitoring by training instructors while encouraging peer-to-peer sharing",
+      "Results": "+200: Onboarding programs co-created in 1 year with 4 trainers and 20 business experts; x3: Partner productivity (with shorter and more efficient training content); 98%: Completion of training paths (internal and external)"
+    },
+    {
+      "Customer Name": "DigiRail",
+      "Industry": "Railway Training / Professional Education",
+      "Challenge": "Increase revenue by launching complementary 100% digital and blended offer; Increase number of clients served by each trainer by reducing in-person time",
+      "Solution": "Development of training content in record time with authoring tool; Collaboration between clients and trainers through contextual forums, groups and news feeds; Platform accessible on computers, mobile devices and tablets",
+      "Results": "95%: DigiRail client satisfaction; -30%: Reduction of time spent by trainers in face-to-face sessions"
+    },
+    {
+      "Customer Name": "Atlantic",
+      "Industry": "Retail (appears to be electronics/technology retail)",
+      "Challenge": "Train sales teams in each store effectively on partner products; Create a community of exchange between sellers and product experts; Improve revenue through better trained teams on products; Optimize training time for store teams; Offer multi-modal training experience (PC, tablets, smartphone)",
+      "Solution": "Implementation of 360Learning platform with collaborative features",
+      "Results": "430 modules & 477 programs created, with 73% completion rate (vs. 15% before); 22,717 connections per month in last 12 months (vs. few thousand before); 11,424 social reactions & 531 comments (vs. no social interaction); 165 training certificates delivered (vs. 0 before)"
+    },
+    {
+      "Customer Name": "Cegid",
+      "Industry": "SaaS Software (CRM Cloud and ERP solutions)",
+      "Challenge": "Intensify customer training to maximize use of Cegid solutions; Capture productivity gains on training of 100,000 Cegid customers by increasing digital training",
+      "Solution": "Development of training content in record time thanks to 360Learning authoring tool; Collaboration between clients and Cegid experts through contextual forums, groups and news feeds; Follow-up of customer satisfaction and feedback through the dashboard",
+      "Results": "100k: Clients trained by a team of 10 people; 90%: Customer satisfaction rate on training"
+    },
+    {
+      "Customer Name": "Bergerat Monnoyeur",
+      "Industry": "Heavy Equipment / Caterpillar Dealer",
+      "Challenge": "Ensure development of employees' skills throughout their careers; Provide smooth onboarding for new hires; Create varied training program adapted to needs of field teams",
+      "Solution": "Collaborative authoring tool allows teams of technical experts to quickly co-create and maintain more than 200 training modules; Decentralization of training management thanks to user roles and multi-group learner management; Implementation of mobile app for direct access to training; Strong engagement (+30K comments/reactions) thanks to collaborative features",
+      "Results": "1: Training completed by 50% of technicians per month; x3: Frequency of training; -67%: New process/training deployment time"
+    },
+    {
+      "Customer Name": "Semarchy",
+      "Industry": "Master Data Management and Data Integration Software",
+      "Challenge": "Unable to respond to all training requests while ensuring delivery of training content roadmap; Scale training efforts of internal & external stakeholders (employees, partners, resellers, etc); Improve brand image by contributing to customer satisfaction and product adoption; Propose alternative to face-to-face training during pandemic",
+      "Solution": "Use of co-authoring tool to reduce time spent in content creation and training management; Use of collaborative learning features to measure training quality with continuous improvement approach; Use of content templates to quickly launch new training sessions; Reporting capabilities allow training team to monitor learners",
+      "Results": "84%: Average satisfaction rate from learners; 89%: Average completion rate since launch vs 80% objective; x2: Increase in capacity of trainings published by trainer"
+    },
+    {
+      "Customer Name": "La MAIF",
+      "Industry": "Mutual Insurance",
+      "Challenge": "Create roadmap for company's digital transformation initiative; Provide training for 8,500 MAIF employees on new Digital trends in \"Digital Academy\" format; Assist Group's Top 20 stakeholders in developing digital skills; Consolidate, organize and launch all training programs; Implement sustainable digital training framework",
+      "Solution": "Implementation of 360Learning platform for digital transformation training",
+      "Results": "8,500 employees; 15 complete training programs launched, each including 75+ courses; 90% participation rate; 2h training time per active user each month; 50 trainers and project managers collaborating on training creation"
+    },
+    {
+      "Customer Name": "Qare (Sales Training)",
+      "Industry": "Telemedicine / Healthcare",
+      "Challenge": "Challenge to develop sales skills of increasingly growing number of salespeople; Complexity of ensuring clear understanding of processes remotely; Difficulty for managers to ensure consistent pitch for teams from distance due to high workload during COVID",
+      "Solution": "Use of pitch question tool for realistic roleplay scenarios; Quizzes allow managers to evaluate learners' skills and knowledge; Ability to share best pitch submissions enables sharing of best practices from top performers",
+      "Results": "/10: Error rate of process implementation vs. September 2020; 64%: Decrease in loss of health care practitioners vs. September 2020; 86%: Decrease in sales team turnover rate vs. H1 2020"
+    },
+    {
+      "Customer Name": "Qare (Customer Training)",
+      "Industry": "Telemedicine / Healthcare",
+      "Challenge": "Train healthcare professionals on best practices in teleconsultation and use of Qare solution; Implement \"scalable\" training method adapted to company's rapid growth",
+      "Solution": "Collaborative authoring tool allows teams of teleconsulting experts to quickly co-create and update training content; Forums and reactions allow direct communication between trained health professionals and Qare team",
+      "Results": "/10: Training cost per client during COVID-19; 75%: Reduction of time spent on administrative tasks; x20: # of clients trained without increasing size of training team"
+    },
+    {
+      "Customer Name": "Safran",
+      "Industry": "Aerospace / Defense",
+      "Challenge": "Complexity and low speed of content creation with SAP SuccessFactors; Complexity to manage and update user-generated content; Low learner engagement",
+      "Solution": "360Learning as complement to SAP SuccessFactors; Enable internal subject matter experts to share best practices at scale",
+      "Results": "250 SMEs in 42 Leaders' Communities (by subsidiary, function and/or region) creating 1,700 courses with high business impact (ex: 1 course resulting in number of work accidents divided by 2) in 12 months"
+    },
+    {
+      "Customer Name": "Malt",
+      "Industry": "Freelance Marketplace",
+      "Challenge": "Create Sales Academy to offer salespeople training tailored to individual needs; Decentralize training creation for scaling; Create common knowledge base by crowdsourcing expertise; Build and deploy training programs more efficiently",
+      "Solution": "Use of videos to create engagement and communicate impactfully; Pitch competitions among salespeople with manager evaluation; Use of authoring tool for content creation",
+      "Results": "90%: Sales rep participation in pitch competition; >2h: Time freed up for experts/month in face-to-face training; 25%: Sales teams created content in first 2 months"
+    },
+    {
+      "Customer Name": "Bledina (Danone subsidiary)",
+      "Industry": "Baby Food / Healthcare",
+      "Challenge": "Quickly train medical and pharmaceutical representatives on science, products and services concepts; Standardize knowledge and skills through onboarding and continuous training; Improve customer engagement",
+      "Solution": "Construction of microlearning product and service programs for targeted training; Use of app on tablets and smartphones for direct field team access; Deployment of Blended Learning to optimize synchronous time",
+      "Results": "33%: Time saved by experts at each product launch; x1.7: Rate of skill coverage (From 55 to 95%); 7: Days to deploy 100% digital training"
+    },
+    {
+      "Customer Name": "SimilarWeb",
+      "Industry": "Digital Intelligence / Analytics",
+      "Challenge": "Not specified in detail (Quote-focused case study)",
+      "Solution": "Leveraging 360Learning's platform for empowering anyone to be coach, trainer, or group admin",
+      "Results": "\"360Learning allows anyone in the company to be a coach, trainer, group admin, etc. It's not an HR or enablement tool; it's a tool being owned by the business.\" - Dror Yaacobi, Director of Global Organizational Development"
+    },
+    {
+      "Customer Name": "Ines CRM (AKIMBO)",
+      "Industry": "CRM and ERP Software",
+      "Challenge": "Intensify customer training to improve use of INES CRM solutions and promote customer retention; Gain productivity on customer training",
+      "Solution": "Decentralization of content creation thanks to intuitive and collaborative authoring tool; Collaboration between customers and INES CRM experts through contextual forums, groups and news feeds; Dynamic training strategy based on training data analysis",
+      "Results": "20%: Decrease in client churn (objective); 30%: Savings on client training costs (objective)"
+    },
+    {
+      "Customer Name": "Pretto",
+      "Industry": "Online Real Estate Credit Broker",
+      "Challenge": "Enable Pretto to grow from 20 to 100 employees in less than a year without increasing training budget; Shorten onboarding time for sales reps while maximizing retention",
+      "Solution": "Collaborative authoring tool makes teams autonomous in creation of training content; Collaboration between learners and experts through contextual forums, groups and news feeds; Dynamic training strategy based on training data analysis",
+      "Results": "x5: Number of employees at Pretto trained per 1 FTE thanks to productivity gains; Improved quota attainment and retention (confidential figure)"
+    },
+    {
+      "Customer Name": "S4M",
+      "Industry": "AdTech / Drive-to-Store Platform",
+      "Challenge": "High team turnover & knowledge gaps increased operational risks; Inefficient access to critical information led to slower customer response time; Non-formalized onboarding processes didn't allow quick ramp-up in fast-growing environment",
+      "Solution": "Decentralized construction of internal knowledge base; Use of program & activity features to drive actionable knowledge sharing and reduce silos; Use of statistics & monitoring to support onboarding & drive decision-making on validation of trial periods",
+      "Results": "/5: Team turnover reduced from 10% to 2% for new-hires; +500: Certificates delivered on various areas of expertise; 20%: of employees co-author courses"
+    },
+    {
+      "Customer Name": "3 Brasseurs",
+      "Industry": "Restaurant / Microbrewery",
+      "Challenge": "Lack of consistency in restaurant menu production; Lack of agility in supporting teams for new menu releases and local adaptations; Uneven access to training; Significant travel costs to train chefs",
+      "Solution": "Provision of technical data sheets supplemented by cooking tutorial videos; Organization of virtual classes with live cooking courses; Access to social features to communicate and share best practices; Provision of tablets in each restaurant",
+      "Results": "$30K: saved by producing video tutorials in-house; 1 week: time on average to prepare and deploy training on new processes; 100%: of employees trained directly vs. 5% before"
+    },
+    {
+      "Customer Name": "Groupe Pasteur Mutualité",
+      "Industry": "Mutual Insurance / Healthcare",
+      "Challenge": "Keep collaborators up-to-date with insurance topics; Familiarize employees with digital world and social aspects; Encourage participation and track daily progress; Facilitate creation and launch of training programs",
+      "Solution": "Implementation of 360Learning as part of Office 365 digitalization strategy",
+      "Results": "42 training programs created, including blended learning programs; 88% participation rate; 93% completion rate"
+    },
+    {
+      "Customer Name": "Devialet",
+      "Industry": "Audio Equipment / Acoustic Engineering",
+      "Challenge": "Create engaging training content with high completion at rate of product launches; Ensure access to training for 200+ employees in 20 stores in 10 countries",
+      "Solution": "Collaborative authoring tool allows product marketing teams to quickly create training; Forums and social reactions maintain direct link between corporate and stores; White-labeled mobile application provides continuous access to training content",
+      "Results": "100%: Of product launches and updates are followed by exhaustive training; 1 ETP: to train 200+ employees in 10 countries"
+    },
+    {
+      "Customer Name": "Splio",
+      "Industry": "Marketing Automation / Customer Experience",
+      "Challenge": "Scale training efforts to support growth and facilitate onboarding internally and for clients; Standardize client training with structured learning journeys; Reduce time to launch and time spent on administrative tasks; Manage both internal and external training programs with one tool across languages",
+      "Solution": "Use of co-authoring tool for content creation in different teams; Reporting capabilities allow client success team to monitor client training; Globalization solution used to manage training in French, English, Spanish and Italian; SSO implementation to facilitate client access",
+      "Results": "-50%: Time spent in training administrative tasks; 88%: Average completion rate in last 12 months; x2: Increase in capacity of trainings published by trainer; 237: Translated courses played in last 12 months"
+    },
+    {
+      "Customer Name": "Groupe Findis",
+      "Industry": "Retail",
+      "Challenge": "Train sales teams effectively on partner products; Create community of exchange with franchisees; Improve revenue through better trained teams; Optimize training time; Offer multi-modal training experience",
+      "Solution": "Implementation of 360Learning platform",
+      "Results": "72 modules & 37 programs created, with 93% completion rate (vs. 20% before); 13,365 connections per month in last 12 months (vs. few thousand before); 3,923 social reactions & 61 comments (vs. no social interaction); 200 certificates delivered (vs. 0 before)"
+    },
+    {
+      "Customer Name": "Ayor",
+      "Industry": "Plumbing and Heating Retail",
+      "Challenge": "Facilitate digitization initiatives; Create open, digital-focused work environment; Keep up with new product launches; 1 single trainer to create all digital training programs for entire group",
+      "Solution": "Implementation of 360Learning platform",
+      "Results": "Over 150 training programs launched in 2 years; 90% average program completion rate; 85% success rate for training programs"
+    },
+    {
+      "Customer Name": "All-In Formation",
+      "Industry": "Training Provider / Professional Education",
+      "Challenge": "Launch new sales offer and new brand to stand out from existing brands; Quickly market training courses from creation to sale with turnkey tool via e-commerce site",
+      "Solution": "Intuitive and collaborative authoring tool to create training courses aligned with brand strategy; Platform customization features for learning experience aligned with marketing positioning; E-commerce site to make training catalog visible and allow end-to-end buying experience",
+      "Results": "44: Courses marketed in first year of operation; 50%: Reduction of time spent on administrative tasks; 692: Learning modules displayed online in 1 year by team of 8 content creators"
+    },
+    {
+      "Customer Name": "AlphaSights",
+      "Industry": "Industry Research Platform",
+      "Challenge": "Streamline course creation process and easily keep training up-to-date; Collaborate with subject-matter experts in scalable and intuitive way; Engage large millennial workforce and provide flexibility",
+      "Solution": "Onboarded 240 subject-matter experts to contribute to digital training using intuitive authoring tool; Launched average of 27 new courses each month while maintaining 95% completion rate",
+      "Results": "97%: of in-course Reactions were positive; 98%: of new joiners felt digital training effectively prepared them for live training; 90%: of new joiners found digital training highly intuitive"
+    },
+    {
+      "Customer Name": "Altarea",
+      "Industry": "Real Estate Development",
+      "Challenge": "Put training at heart of business; Involve and empower trainers on content creation to ensure continuity and knowledge transfer; Offer blended version of onboarding process to increase capacity; Animate Cogedim sales force and modernize training path",
+      "Solution": "Creation of self-service content catalog structured around 5 training pillars; Use of dashboard, evaluation and reminder features to monitor progress; Easy creation and management of groups to reproduce company organization",
+      "Results": "+290%: Evolution of unique connections on platform in 2 years; 94%: Completion rate (11% increase in 1 year); x1.8: Increase in hours of e-learning training in 1 year"
+    },
+    {
+      "Customer Name": "Beyond Retro (Bank & Vogue Group)",
+      "Industry": "Circular Economy / Retail (Second-hand clothing)",
+      "Challenge": "Struggling to build strong company culture across 3 distinct businesses dispersed globally; Existing onboarding processes long, inflexible and required significant time from managers; Insufficient central resources to drive training across 3 businesses; Need to migrate from face-to-face to flexible remote learning model",
+      "Solution": "Enable L&D to work across all 3 groups globally (9 countries) and drive strong company culture; Utilize course authoring tool for up-to-date & efficient onboarding; Empower experts to quickly share knowledge and target specific learner groups; Drive engagement through monitoring functionalities",
+      "Results": "8x: Acceleration of time spent on onboarding new-joiners; 92%: Completion rate; 22%: Of learners purely learn on mobile"
+    },
+    {
+      "Customer Name": "Biozyme",
+      "Industry": "Livestock Nutrition / Animal Microbiology",
+      "Challenge": "Decrease learning gap by driving culture of continuous learning; Optimize onboarding process by building standardized content; Increase performance of teams within supply chain; Drive consistent and up-to-date product training, extending to international dealer network",
+      "Solution": "Co-authoring tool used by internal experts to create & update content; Use of video & recording for exhaustive & interactive training; Extensive use of course catalogue for company-wide knowledge diffusion; Use of dashboard & assessment tools to monitor training progression",
+      "Results": "15%: Of learners frequently access through mobile; 17: Trainings published monthly; 88%: Completion rate"
+    },
+    {
+      "Customer Name": "Buffalo Grill",
+      "Industry": "Restaurant Chain / Grilled Meat",
+      "Challenge": "Ineffective training processes relying exclusively on manager-to-team information transmission; Significant gap between operational work time and training; Risk of inconsistency in adoption of new processes; Significant face-to-face training time",
+      "Solution": "Creation of short tutorials (3 min max) broadcasting single message to 100% of employees; Detailed reporting on training completion through dashboard; Facilitation via active learner communities (e.g. \"Grand Quiz\")",
+      "Results": "1: Less training day per manager per new service/product launched; 85%: Time saving on adoption of new processes (from 3 hours to 30 min); 3 months: Saved on design and launch of digital offer"
+    },
+    {
+      "Customer Name": "CPAM de Meurthe-et-Moselle",
+      "Industry": "Healthcare Insurance / Social Security",
+      "Challenge": "Better welcome new permanent employees (20-30 per year) with blended onboarding and information spread over time (vs. all information in one day); Better utilize HR team by distributing information without necessarily mobilizing HR; Co-construct training with new arrivals",
+      "Solution": "Creation of 5 modules and 2 training programs autonomously; Short formats (15 min max per module); Varied formats: videos, presentations, documents, questions",
+      "Results": "Training program under development (project launched for deployment in 2018)"
+    },
+    {
+      "Customer Name": "Capgemini Engineering",
+      "Industry": "Engineering & Technology Consulting",
+      "Challenge": "Not specified in retrieved content",
+      "Solution": "Not specified in retrieved content",
+      "Results": "Not specified in retrieved content"
+    },
+    {
+      "Customer Name": "AKIMBO",
+      "Industry": "Not specified in retrieved content",
+      "Challenge": "Not specified in retrieved content",
+      "Solution": "Not specified in retrieved content",
+      "Results": "Not specified in retrieved content"
+    },
+    {
+      "Customer Name": "APHP",
+      "Industry": "Healthcare / Hospital System",
+      "Challenge": "Not specified in retrieved content",
+      "Solution": "Not specified in retrieved content",
+      "Results": "Not specified in retrieved content"
+    },
+    {
+      "Customer Name": "Capgemini Engineering (formerly Altran)",
+      "Industry": "Engineering & Technology Consulting",
+      "Challenge": "Training >350 managers globally on 10 new innovative solutions developed by Altran; Mobilizing learners in person over several days was difficult and costly; Young consultants (800 in Belgium) comfortable with digital but often at client sites without natural training orientation; Limited resources for training project: 1 R&D manager and 1 part-time intern; Originally all face-to-face training delivered by 65 trainers on 65 subjects",
+      "Solution": "Experts create courses on 10 innovative solutions themselves with L&D team support; Managers from all over the world connected with experts via collaborative forum directly in courses; Continuous feedback helps improve training programs on the spot; June 2017: Digitized and improved onboarding journey from 5h in-person to Blended format over 2 months with morning welcome session, e-learning, quizzes and webinars; October 2017: Following onboarding success, deployed global training system for 800 Belgian consultants; 2018: Objective to deploy globally",
+      "Results": "350 managers trained globally in less than 2 weeks; Training scaled to all employees impacted by new offers; 300K€ ($350k) savings on travel and training costs; 60%: Faster time to deploy and train a new offer; Creation of 26 modules and 4 training paths autonomously by project team following digital pedagogy best practices (short and well-structured content, varied and innovative formats: Thinglink, Screencast, videos, ppt, images); 100% participation rate and 87% completion rate on onboarding program; 800+ connections per month"
+    },
+    {
+      "Customer Name": "ConnectWise",
+      "Industry": "Technology Solutions Provider Software",
+      "Challenge": "Need to address varying training needs from international workforce with diverse technical backgrounds; Significant time spent by trainers on complex onboarding for 100+ new employees/year consisting of hands-on, virtual and video training; Limited adoption by workforce of digital training on previous platform; Need to migrate large library of existing content to new learning platform",
+      "Solution": "Easy reporting features allow hours of saved time per trainer each week; Scheduling, path, and group features allow easy organization of trainings; Use of social features ensures content remains up to date",
+      "Results": "5 hours: Time saved per week per trainer; 92%: Average annual completion rate; x2: Increase of adoption by employees of 360Learning vs previous LMS (from 45% to 90%)"
+    },
+    {
+      "Customer Name": "Dietsmann",
+      "Industry": "Energy Maintenance / Specialist Energy Services",
+      "Challenge": "Strengthening impact of training through decentralized organization (100 countries); Meeting regulatory challenges in energy sector; Modernizing image of training; Managing 6,000+ employees across Europe, Africa, Asia and South America",
+      "Solution": "Project team created courses using user-friendly authoring tool and AI feature, leveraging historical resources; Authors using AI feature and Globalization to translate courses easily; Automation key for group of 6000+ users: public APIs used to make life easier",
+      "Results": "+1,800: Certifications; 1h21: Training hours per learner; 59: NPS Learner (Apple score is 61)"
+    },
+    {
+      "Customer Name": "Emergenetics International",
+      "Industry": "Human Development / Organizational Psychology",
+      "Challenge": "Decentralized approach to training & content delivery making it difficult to provide training in consistent manner and assess Associates' level of knowledge and ability to create quality training experiences; High use of printed materials in training negatively impacting company's core value on Sustainability and creating excessive waste every time materials need updating",
+      "Solution": "Development of blended learning solution where content delivered via 360Learning and revisited in live sessions; Online assessments of associates' understanding of Emergenetics' core concepts; Extensive use of internal authoring tool to create engaging and interactive learning; Single sign-on capabilities with website provided seamless experience for clients",
+      "Results": "98.7%: Completion rate of training Associates need to go through; 700: Sheets of paper saved per year per Associate; 37%: Reduction in training time"
+    },
+    {
+      "Customer Name": "Eurostyle Systems",
+      "Industry": "Automotive / Interior & Exterior Solutions Manufacturing",
+      "Challenge": "Multilingual training: manage creation and translation of training courses in 10 languages for 3,200 employees with limited resources while ensuring quality of content in each language; Limited resources: 1 FTE to gather and transform knowledge of in-house experts into training and administer training to 3,200 employees; International coordination: ensuring effective collaboration with HR relays in 11 countries to guarantee proofreading, redistribution and local understanding of training courses",
+      "Solution": "Rapid digitization of documents supplied by in-house experts into interactive training courses using 360Learning authoring tool powered by Artificial Intelligence; Automatic translation of activities into 10 languages and complete monitoring of statistics for all translations using Globalization solution; Decentralized management by each HR manager: ability to monitor progress of learners at group level and interact with community via contextual forum",
+      "Results": "3 days: Saved on content creation; 20k€: Saved on content translation; 10: Languages available for each training created"
+    },
+    {
+      "Customer Name": "Flexport",
+      "Industry": "Freight & Logistics",
+      "Challenge": "Remote onboarding during unprecedented times; Supporting managers with leadership development; Meeting business objectives through training campaigns",
+      "Solution": "Leveraged 360Learning for remote onboarding, leadership workshops, and high-impact campaigns featuring subject matter experts",
+      "Results": "800+ people remotely onboarded in past year; Leadership workshops offered so managers feel developed and supported; Many high-impact campaigns launched through storytelling featuring countless subject matter experts; All accomplished while working from home spread across the globe"
+    },
+    {
+      "Customer Name": "Gardline",
+      "Industry": "Marine Survey / Maritime Services",
+      "Challenge": "Drive training engagement and facilitate interactions across organization; Increase reach and scale of training to 480+ learners, especially for half of force working on vessels at sea; Provide smooth onboarding for new joiners and drive continuous professional development throughout careers; Ensure compliance to yearly mandatory training (legal, etc.); Prior to 360Learning limited to in-person training with low potential to monitor adoption and adherence",
+      "Solution": "Mobile application in offline mode makes training accessible to population in remote locations (even on vessels at sea with limited connectivity); Intuitive and collaborative authoring tool allows for decentralized content creation; Feedback loops enable experts to keep courses up-to-date, promote transparency, and free up valuable time for L&D; Forums and social reactions maintain direct link between trainers and field workers",
+      "Results": "20%: Less time spent on in-person training by digitizing technical training; x2: Increase in reach, including the 46% of organization working in field; 15 days: Worth of time saved for HR in delivering onboarding training"
+    },
+    {
+      "Customer Name": "Groupe CRIT",
+      "Industry": "Recruitment & Temporary Staffing",
+      "Challenge": "For Internal Training: Difficulty due to geographical distance offering same training to 2,000 employees; Too much time lag between release of new internal tool and training deployment; Underutilization of internal talent in content creation and updating; For Temp Worker Training: Difficulty meeting client expectations for responsiveness - training couldn't be standardized or accelerated; Duration and cost of onboarding too high for agencies and clients, directly impacting margin on assignments; Difficulties in continuously upskilling/reskilling temporary staff on diverse trades and skills required by client companies",
+      "Solution": "Internal Training: Authoring tool digitizes face-to-face training, making accessible from anywhere; Rapid uploading of new content for more reactive deployment of new tools; Dynamic approach through \"reactions\" and comments for better engagement; Temp Worker Training: Decentralization of learner management (profile creation, training assignment) through platform groups; New competitive advantage: ability to provide already-trained temps thanks to digital training; Increased margins for agencies who can train temp workers faster by re-utilizing training content; Certification feature enables admins to see which skills acquired by each worker at any given time",
+      "Results": "4 months: Reduction between tool launch and training deployment; 230: Courses created in 1 year; 97%: Of modules considered \"relevant\" by learners; 78%: Reduction of time allocated to training temporary workers; 2 FTE: On average to train 650+ temps on 3 different projects"
+    },
+    {
+      "Customer Name": "Groupe E",
+      "Industry": "Energy / Utilities (Swiss Energy Supplier)",
+      "Challenge": "Need to bring together several subsidiaries (2,400 people on 78 sites) with heterogeneous processes and training tools, and problems of information and statistics feedback; Need to offer training content in 2 languages spoken by employees (French and German); Need to digitalize 95% face-to-face training of field teams not used to e-learning; Need to reduce environmental impact and cost of classroom training",
+      "Solution": "Collaborative authoring tool allows training team to pilot training projects with business experts and field teams; Mobile app enables ongoing training especially for field teams; Platform's multilingual capabilities allow for smooth collaboration with translation agencies",
+      "Results": "11%: Of learners learn on their mobile app; 2,308: Courses made available (of which 156 created with authoring tool); -6k kg CO2: Saved, reducing 30,000 km of travels related to training"
+    },
+    {
+      "Customer Name": "Hardis Group",
+      "Industry": "Digital Consulting & Services / Software (Reflex WMS)",
+      "Challenge": "Difficulty mobilizing learners on-site over several days was difficult and costly; Inconsistent upskilling of partners and customers because of trainer unavailability; Difficulty responding to wide diversity of needs and providing customized trainings at scale; Risk in company's international development due to in-person training constraints",
+      "Solution": "Thanks to catalog, e-learning modules and training paths hosted in structured way, responding to variety of learning needs; Each client has own private group ensuring unique and customized customer experience and dedicated space for learners to interact and learn from each other; Blended learning programs enabled",
+      "Results": "65: Modules created over 2 years, available in French and English; 2,000: Pieces of feedback provided; 30-40%: Decrease in time spent on in-person training"
+    },
+    {
+      "Customer Name": "Flexport",
+      "Industry": "Freight & Logistics",
+      "Challenge": "Not specified in detail (Quote-focused case study)",
+      "Solution": "Leveraging 360Learning's platform capabilities",
+      "Results": "\"With 360Learning we were able to remotely onboard 800+ people in the past year with the industry context they need to navigate these unprecedented times, offer leadership workshops so that managers feel developed and supported, and launched many high-impact campaigns through storytelling to meet business objectives featuring countless subject matter experts. Oh...all while working from home spread across the globe.\" - Alexis Burbul, Manager, Sales Enablement"
+    },
+    {
+      "Customer Name": "Idea Public Schools",
+      "Industry": "Education / Charter Schools",
+      "Challenge": "Increase employee performance, satisfaction and retention to support & drive company scaling and expansion; Build an engaging digital learning experience for all staff members, in a cost-efficient way; Leverage internal knowledge, and build a fully supported institutional knowledge base",
+      "Solution": "The collaborative learning approach was rolled out quickly to all 7,600 employees within 2 months, with +1,300 courses created by +150 authors; This included a wide variety of training, ranging from compliance training to role-specific training; The platform allows IDEA Public Schools to train actual & new employees in a fully remote model",
+      "Results": "95%: New employee retention, vs. 92% last year (i.e. retention of +30 employees); 318k$: Savings generated by digitalizing the full new teacher program (+1200 new teachers); 98%: Completion of compliance training (vs. 87% before)"
+    },
+    {
+      "Customer Name": "MG Motor & Novateam",
+      "Industry": "Automotive / Electric Vehicles",
+      "Challenge": "Heterogeneity of knowledge and skills on the range and topics related to electromobility; Difficulty in training dealers due to limited human resources; Lack of training follow-up: non-centralized and organized approach to training implementation resulting in a lack of visibility; Need to train the network quickly due to the growing number of new dealerships",
+      "Solution": "Use of the collaborative authoring tool to develop impactful training content in a format adapted to the target audience; The extraction of data and reports allows the MG Motor team to pilot training projects with the different hierarchical levels and the field teams; Forums and social feedback maintain a link between MG Motor, and the field in order to iterate, and have allowed the creation of a community",
+      "Results": "75%: Vendor participation in training from the first year; 100%: Average completion in the first year; 100%: Relevance score and satisfaction"
+    },
+    {
+      "Customer Name": "Galeries Lafayette",
+      "Industry": "Retail / Department Store",
+      "Challenge": "14,000 Users; No professional email address for learners in retail stores; Connection from in-store PC or Tablet; Complexity and low speed of content creation; Complexity to manage and update user-generated content; Low learner engagement; Low performing mobile app",
+      "Solution": "360Learning as complement to Cornerstone On Demand; Standard connector developed with Cornerstone On Demand offering a seamless interface between the two tools; Enable internal subject matter experts to share best practices at scale",
+      "Results": "35: Internal experts identified and activated to create courses vs. 3 before; 388 courses & 223 programs created, with 90% completion rate vs. 20% completion rate before; 20,000 connections per month for the last 12 months (vs. several hundred before); 1,801 skills badges granted (vs. 0 before)"
+    },
+    {
+      "Customer Name": "Urbanbubble",
+      "Industry": "Property Management / Residential Services",
+      "Challenge": "Support rapid company expansion by delivering digital and consistent training across an increasing pool of employees; Drive training completion, especially of mandatory training on regulatory and safety topics; Build an onboarding program for new-joiners, and increase time to productivity; Become a learning organization",
+      "Solution": "The mix of off-the-shelf and in-house content allows to build a strong curriculum for mandatory trainings; The co-authoring tool enables quick roll-out and frequent updates (for example allowing quick roll-out of Covid training); The assessment and monitoring features in the platform drive training completion",
+      "Results": "23k£: Annual savings on training-related travel expenses; 85%: Reduction of time spent in training, moving from in-person to digital; 85%: Completion of mandatory training (of which half in the first 5 days)"
+    },
+    {
+      "Customer Name": "Rivalis",
+      "Industry": "Business Consulting / SME Advisory",
+      "Challenge": "Need for more flexibility to initiate and train consultants throughout France; Personalization of training and support for new consultants; Streamlining onboarding path for all consultants regardless of their experience; Upskilling consultants on varied topics",
+      "Solution": "Creation of a blended onboarding path, including e-learning activities and face-to-face courses; Use of the collaborative authoring tool by internal and external experts to develop the training content; Provision of training via course assignment but also in free access via the catalog; Training solution accessible 24/7",
+      "Results": "99%: Of learners confirm that the training is relevant to them; +14: Additional training subjects added to the catalog; /10: time to kick off the training (nb of days learners need to wait before starting their training)"
+    },
+    {
+      "Customer Name": "Partenord Habitat",
+      "Industry": "Public Housing / Real Estate",
+      "Challenge": "Need to train the 500 employees in a short time, in order to support the internal reorganization and the adoption of new processes; Need of digitizing face-to-face training, which is time-consuming and cumbersome to organize; A face-to-face onboarding process, mobilizing 30% of the trainers' time for the logistical management of the onboarding",
+      "Solution": "Development of various online onboarding paths to optimize internal resources; Use of the dashboard to track learners' progress; Quizzes allow for the evaluation of skill acquisition and knowledge retention",
+      "Results": "50%: Reduced time spent on onboarding newcomers; 96%: Completed modules; x2: Acceleration of the time required to train the 500 employees on the reorganization (from 6 to 3 months)"
+    },
+    {
+      "Customer Name": "Server Products",
+      "Industry": "Food Service Equipment / Commercial Equipment",
+      "Challenge": "ADP Learn's clunky design was frustrating and caused low to no engagement, untrackable progress, and an inability to import SCORM files; Lack of robust reporting meant they could not track completion rates or conduct knowledge checks",
+      "Solution": "Full onboarding paths have been established, with courses available both as assigned learning paths and a la carte within their new \"Server University\"; Their sales training has exponentially expanded due to high adoption and platform capabilities; Learners are realizing the benefits of collaborative learning: they're interacting via Reaction Scores and submitting Learning Needs to streamline content creation and identify training gaps",
+      "Results": "2950%: Increase in Engagement (In one year, went from 2 learners (ADPLearn) to 61 learners (360Learning)); 100%: Completion rate of paths, compared to 33% from 2023/2024; 107: Active Courses created from Q1 2024 to Q1 2025"
+    },
+    {
+      "Customer Name": "Life Project 4 Youth (LP4Y)",
+      "Industry": "Non-Profit / Youth Development",
+      "Challenge": "Facilitate the creation and sharing of training content for LP4Y \"catalysts\" as well as trained youths; Share an easily accessible (i.e., mobile, offline) training catalog for marginalized populations",
+      "Solution": "The collaborative authoring tool allows LP4Y teams and ecosystem partners to easily co-create and update training content; The mobile application in offline mode and the collaborative forums make training accessible to a large population of marginalized youth",
+      "Results": "200: Volunteers per year who do their onboarding and continuing training on 360Learning; 3500: Marginalized youth who learn on 360Learning"
+    },
+    {
+      "Customer Name": "Helmet House",
+      "Industry": "Motorcycle & Powersports Distribution",
+      "Challenge": "No single source of truth on Helmet House's product portfolio, making it difficult to inform dealerships on Helmet House brands & product features; Limited control over dealership training, due to: No organized approach to training at external dealerships; Limited priority focus on helmets & apparel in dealerships' training efforts; As a result, Helmet House's full sales potential not reached due to products not being at top of mind in dealerships",
+      "Solution": "Use of co-authoring tool to develop brand & product training in collaboration with brand teams to engage sales teams on the brand universe; Easy integration of tools like Genially and Powerpoint enables the team to animate content in diverse ways (quizzes, questions) to drive engagement and reinforce learning; Use of monitoring tool linked to incentive program to drive program engagement and completion, and subsequently, dealer performance",
+      "Results": ">10%: Of dealerships reached through the first program; 30min: Of monthly engagement by learners; 80%: Average completion rate"
+    },
+    {
+      "Customer Name": "APHP (Assistance Publique - Hôpitaux de Paris)",
+      "Industry": "Healthcare / Hospital System",
+      "Challenge": "In April 2020, APHP had to take up a major challenge: to train 10,000 healthcare professionals on the use of ORBIS software, a software used for the reception and follow-up of patients suffering from Covid-19",
+      "Solution": "The collaborative authoring tool, the mobile app, as well as the contextualized forums within the trainings were the key elements that led to the success of this project; They allowed - in less than 7 days - the training teams of the APHP to: Set up a platform accessible to all; Create training content; Diffuse it and ensure a thorough understanding of the tool",
+      "Results": "10,000: Healthcare Professionals trained; 7: Days to deploy the trainings"
+    },
+    {
+      "Customer Name": "Dietsmann",
+      "Industry": "Energy Maintenance / Specialist Energy Services",
+      "Challenge": "Strengthening impact of training through decentralized organization (100 countries); Meeting regulatory challenges in energy sector; Modernizing image of training; Managing 6,000+ employees across Europe, Africa, Asia and South America",
+      "Solution": "Project team created courses using user-friendly authoring tool and AI feature, leveraging historical resources; Authors using AI feature and Globalization to translate courses easily; Automation key for group of 6000+ users: public APIs used to make life easier",
+      "Results": "+1,800: Certifications; 1h21: Training hours per learner; 59: NPS Learner (Apple score is 61)"
+    },
+    {
+      "Customer Name": "Eurostyle Systems",
+      "Industry": "Automotive / Interior & Exterior Solutions Manufacturing",
+      "Challenge": "Multilingual training: manage creation and translation of training courses in 10 languages for 3,200 employees with limited resources while ensuring quality of content in each language; Limited resources: 1 FTE to gather and transform knowledge of in-house experts into training and administer training to 3,200 employees; International coordination: ensuring effective collaboration with HR relays in 11 countries to guarantee proofreading, redistribution and local understanding of training courses",
+      "Solution": "Rapid digitization of documents supplied by in-house experts into interactive training courses using 360Learning authoring tool powered by Artificial Intelligence; Automatic translation of activities into 10 languages and complete monitoring of statistics for all translations using Globalization solution; Decentralized management by each HR manager: ability to monitor progress of learners at group level and interact with community via contextual forum",
+      "Results": "3 days: Saved on content creation; 20k€: Saved on content translation; 10: Languages available for each training created"
+    },
+    {
+      "Customer Name": "HEC (Innovation & Entrepreneurship Center)",
+      "Industry": "Education / Business School",
+      "Challenge": "Design and run a hybrid coaching program, based on the pedagogical and academic resources of HEC; Maximize the impact of the program by scaling it internationally; Create a committed entrepreneurial community; Enable learners to launch their entrepreneurial projects, and with impact",
+      "Solution": "The authoring tool enables to structure the learning path, while varying the learning formats; The user-friendly platform allows the business experts to manage their programs with autonomy; The forums and social reactions facilitate regular and constructive exchanges between the participants and the educational team",
+      "Results": "x2.1: More learners trained after 1 year; 97%: Of learners were very satisfied with the training; 100%: % de contenus créés sera réutilisé (content will be reused)"
+    },
+    {
+      "Customer Name": "Heineken",
+      "Industry": "Beverage / Beer Manufacturing",
+      "Challenge": "Fragmented learning: 85 operating companies managed training independently; Content chaos: Years of accumulated material made it hard for learners to find relevant resources; Low engagement: Learners were overwhelmed by confusing navigation, while admins found the system slow and unrewarding; Poor mobile access: System lacked seamless, on-the-go mobile learning",
+      "Solution": "Global Access: Implemented UBREW for 24/7 mobile access and global scale with local flexibility; AI Efficiency: Used AI for automatic translation and fast creation, enabling \"design once, deploy everywhere\"; Collaborative Creation: Empowered SMEs via an ambassador network for peer-to-peer content creation; Skills Focus: Enabled search by skills and competencies to proactively identify and address skills gaps",
+      "Results": "65%: of yearly engagement in 1.5 months (vs. old system); 25%: employees active in 6 weeks; 7: Months to full rollout"
+    },
+    {
+      "Customer Name": "La Pataterie",
+      "Industry": "Restaurant / Franchise",
+      "Challenge": "Ensure a harmonious and consistent customer experience by continuously communicating with franchisees and their teams on the \"original\" know-how of the LA PATATERIE network; Absence of a standard onboarding process, with little visibility for the network head on the adoption of best practices and the respect of hygiene rules in restaurants; Loss of productivity for teams due to the need to travel for training",
+      "Solution": "Implementation of a \"sales event\" course and an opportunity for Q&A via the forum before the launch of a new menu; Implementation of a blended learning onboarding program to allow franchisees to quickly train their new employees as soon as they arrive; The white-labeled app allows for a 100% mobile and personalized experience, essential for restaurants",
+      "Results": "+14%: Annual increase in the completion rate of distance learning certification courses from 70% to 80%; x2: Number of people registered for training on new menus"
+    },
+    {
+      "Customer Name": "SIG France",
+      "Industry": "Construction Distribution / Building Materials",
+      "Challenge": "Move from 100% face-to-face training to simple and open access to training for all 2,000 employees of the group on safety, professions, languages and internal software; Train maximum number of employees without having to travel for traditional face-to-face training",
+      "Solution": "Creation of 183 modules and 103 training paths by 18 internal experts, without prior e-learning experience; Use of new pedagogical formats: Prezi, Thinglink and streaming videos",
+      "Results": "86%: Completion rate for training paths; Voluntary usage generated; Support for face-to-face training"
+    },
+    {
+      "Customer Name": "Kingfisher",
+      "Industry": "Retail / DIY & Home Improvement",
+      "Challenge": "Support the Kingfisher global strategy; Rationalize & Decentralize; Maximize talent acquisition and retention; Engage Trainers & Learners; Change the culture (top-down to an expert-centric approach)",
+      "Solution": "ADP / 360Learning IT integration: API & SSO-based connector for user provisioning and statistics collection; 20,000 employees across 6 major European retail brands (B&Q, Castorama, Brico Dépôt, Screwfix, Koçtas, Shop online)",
+      "Results": "[Not specified in detail in source material]"
+    },
+    {
+      "Customer Name": "AKIMBO",
+      "Industry": "Sales Training / Professional Education",
+      "Challenge": "Large gap in engagement and performance among students, especially due to a fear of speaking up for shy students; Need to differentiate through innovation; Difficulty in increasing the number of students hosted due to the logistical constraints of the classroom and the bandwidth of the training teams; Need to overcome the logistical constraints of face-to-face training",
+      "Solution": "The authoring tool allows for fast, high-volume content creation; Agility with the integration of third-party tools allows for innovative formats (videos, quizzes, etc.) and student engagement; Collaborative features allow students to overcome difficulties in speaking up",
+      "Results": "100%: Work placement rate of participants following training; +10: Increase in satisfaction rate given by graduation students; +100: Increase in the number of participants trained per month"
+    },
+    {
+      "Customer Name": "Vitalograph",
+      "Industry": "Medical Devices / Respiratory Diagnostics",
+      "Challenge": "Employee feedback survey highlighted a significant lack of investment in learning and development, with low scores in Organizational Learning and Capability Development; Notable deficiency in information sharing and adapting to market changes; The organization needed an efficient way to deliver training across 4 countries at considerable speed, given the growth of the organization (headcount has more than doubled in the last 2 years)",
+      "Solution": "By gathering learning needs directly from employees, the platform ensures that training content is highly relevant and tailored to address actual challenges faced by the workforce; The platform incorporates third-party content, OpenSesame to enhance employee skills and knowledge; Thanks to the Audience Builder, the system automatically enrolls employees in training, without administrative hassle",
+      "Results": "50%: Reduction in employee turnover; 250: Employees onboarded in the past 9 months; 90: In-house courses created and deployed"
+    },
+    {
+      "Customer Name": "Shift",
+      "Industry": "Automotive / Used Car E-Commerce",
+      "Challenge": "Significant time spent by management on the fully in-person onboarding process (i.e. over 8 days); Important performance gaps by field teams regarding both hard skills (tools and software) and soft skills (negotiation), leading to failed negotiations, low conversion rates, and limited cross-selling; Manual approach to training monitoring (in google sheets) leading to low completion rates, and valuable L&D-resources spent on time-consuming tasks",
+      "Solution": "Development of a blended onboarding program, including digital learning activities, and in-person evaluation; Use of the co-authoring tool by internal experts to develop the training content; Widespread use of mobile solution by learners to accommodate in-field continuous learning; Use of the Sales Enablement solution providing field teams the opportunity to record, and submit their pitch for evaluation on a set of pre-defined criteria",
+      "Results": "50%: Reduction in time spent on onboarding; 1/3: Of learners connecting via mobile devices, enabling continuous upskilling of learners; 95%: Completion rate"
+    },
+    {
+      "Customer Name": "Oresys",
+      "Industry": "Management Consulting / IT Consulting",
+      "Challenge": "Develop a new and adapted digital training approach for all consultants; Provide continuous training on business and sectoral subjects, work methodologies and internal tools; Mobilize the expertise and skills of all consultants to establish a common base; Develop a culture of self-directed learning and proactive engagement",
+      "Solution": "The authoring tool allows you to quickly and seamlessly assemble content, facilitating the creation process; The platform's ergonomics guarantee ease of learning at all times and for all consultants; The variety of pedagogical features generates engagement and ensures skills development",
+      "Results": "100%: Content is created by consultants and distributed to all teams; 2/3: Consultants log on at least once a month; x2: Consultants have become active authors in less than a year"
+    },
+    {
+      "Customer Name": "MEDIAPOST",
+      "Industry": "Marketing Services / Direct Mail",
+      "Challenge": "Digitize the training plan for 1000 employees in support functions, distributed across 250 sites in France, not very comfortable with digital and a priori not very inclined to train online; Train primarily on the commercial offer and sales techniques - especially for new arrivals; Small team (2 people including 1 intern) with few resources but high motivation to carry the project and drive change",
+      "Solution": "23 paths and 46 modules created by the internal team; Attractive formats: videos, Thinglink, Prezi for example; Deployment in 3 phases (test & learn approach): Pilot on a small population (20 people) to collect feedback; Test on a hundred employees to test training on a larger scale; Global launch at the end of September",
+      "Results": "4000+ connections since launch; 420+ social interactions; 146 badges obtained"
+    },
+    {
+      "Customer Name": "Orpi",
+      "Industry": "Real Estate / Property Management",
+      "Challenge": "Increase the volume of training hours delivered to agency employees; Improve the pedagogical quality of the training courses offered; Support the digital transformation of services; Reduce the cost of training, especially in an industry with a high turnover",
+      "Solution": "The construction of dedicated courses for real estate agents with more than 32 hours of training delivered; An active social community, through the use of forums that allow for questions and reward answers; A well-defined, multi-channel communication plan to create commitment and motivation",
+      "Results": "x2: The average time spent per month in training has doubled, allowing Orpi to reach its training hours objectives; 99%: satisfaction rate – a 23% increase from prior face-to-face training"
+    },
+    {
+      "Customer Name": "Stanley Black & Decker (FACOM)",
+      "Industry": "Tools & Hardware Manufacturing",
+      "Challenge": "Need to train the sales force on a monthly basis on new Group products and sales pitch; Small training team: 1 employee dedicated to design, production and educational distribution; Hold the monthly production pace without outsourcing content creation",
+      "Solution": "Ensure the trainer's skills development and autonomy to enable them to produce and distribute real-time training to the entire sales force; Collect field feedback on all products launched during the year",
+      "Results": "50: Training courses produced over the year, completely autonomously, by the dedicated resource - in-house production of 100% of educational content over the year; 2 hours: Average production time for training (vs. several weeks before); 80+: Field feedback collected (videos, comments); 97%: Completion rate"
+    },
+    {
+      "Customer Name": "Socotec",
+      "Industry": "Construction / Risk Management Consulting",
+      "Challenge": "Reduce the cost and duration of training of 5,000 field inspectors in 25 countries by reducing face-to-face training",
+      "Solution": "The experts and the training team co-created content based on existing face-to-face material; Experts interact with learners through Collaborative Learning features (i.e., forum, group); The content is continuously improved thanks to the 5,000 monthly social reactions sent via the platform",
+      "Results": "30%: Reduction of onboarding training time; 500k€: Of potential incremental income at the end of the pilot through training time savings"
+    },
+    {
+      "Customer Name": "Lucca",
+      "Industry": "SaaS / HRIS Software",
+      "Challenge": "The significant amount of time spent by HR and business managers on repetitive manual tasks made their onboarding process unscalable; Challenging to onboard 30 new employees per week, while necessary for Lucca's growth; Pressing need to share essential knowledge and preserve the company's culture through hypergrowth",
+      "Solution": "Implementation of paths for cross-functional training (HR, Finance, Security, Revenue, Operations, Product training for newcomers; Integration of videos, quizzes, and zoom webinars to drive engagement by diversifying content format; Automated and synchronized user management with Lucca HRIS",
+      "Results": "-50%: Time spent by managers on onboarding; -4h: Per week for the HR team on manual tasks & content creation; +200: Ability to onboard 200 more people"
+    },
+    {
+      "Customer Name": "SCC",
+      "Industry": "IT Services / Infrastructure Services",
+      "Challenge": "Digitize training for 700 internal employees on: SCC company, SCC's specific offerings, product ranges from partners (e.g., Lenovo); Gain productivity and reactivity; Allow SCC experts/knowledgeable employees to share their knowledge internally with help from internal e-learning project manager; Generate interactions between employees internally; Enrich training catalog with Marketplace content",
+      "Solution": "138 modules and 109 courses created by 30 internal authors, with diverse formats (ppt, videos, images, questions, files, Prezi); Integration of off-the-shelf \"Digital Passport\" course (Hub Institute); Approximately 300 new employees join the company each year",
+      "Results": "Average participation rate of 74% and completion rate of 93%; Nearly 1000 social interactions on the platform"
+    },
+    {
+      "Customer Name": "TelNet",
+      "Industry": "Telecommunications / Unified Communications",
+      "Challenge": "Build culture of continuous learning and ensure fully remote training for employees across the country; Support product launches and adoption through training; Improve quality of support teams by delivering relevant and up-to-date training",
+      "Solution": "Use of co-authoring tool to create relevant content with in-house SMEs and trainers; High use of diverse number of formats, documents, and videos supported by platform to ensure engaging training experience; Forum to allow trainers and experts to ask questions and interact; Both \"video pitch\" and evaluation features used to ensure training completion and adoption",
+      "Results": "53%: Increase in Customer Satisfaction Score over a 6-month period; x2.5: More training shipped per year; 60%: Cost reduction on internal product training alone"
+    },
+    {
+      "Customer Name": "METRON",
+      "Industry": "CleanTech / Energy Management",
+      "Challenge": "Lack of structured approach to ensure training content is relevant and up-to-date; Need to strengthen onboarding and ongoing training of Operations team in deployment of new services to customers to maximize effectiveness and quality in the field; Need to establish learning culture to retain expertise and limit turnover in context of hypergrowth",
+      "Solution": "Use of forums allows active knowledge sharing among peers and generates instant feedback to improve training programs; Attribution of different roles to different users ensures that both expertise of L&D program managers and knowledge of business experts are systematically leveraged, making Collaborative Learning fundamental piece of METRON's content creation strategy",
+      "Results": "8/10: Average program satisfaction rate; x6: Frequency of content updates (from semi-annual to monthly); >20%: Of employees regularly create content"
+    },
+    {
+      "Customer Name": "SafeTeam Academy",
+      "Industry": "Healthcare Training / Professional Education",
+      "Challenge": "Train healthcare professionals on massive scale by ensuring optimal follow-up and completion of training; Increase efficiency in creation of training courses and their updates in accordance with regulatory changes (Qualiopi); Increase customer satisfaction by offering innovative and engaging training program",
+      "Solution": "Authoring tool allows for easy updating of courses; Various content formats offered by platform allow for immersive e-learning and face-to-face learning experience; Dashboards used to track learner completion and progress; Message and notification features make it easy to follow up with learners to ensure completion",
+      "Results": "92%: Completion rate of training by professionals; 78: Available training courses; +10k: Trained learners"
+    },
+    {
+      "Customer Name": "Yousign",
+      "Industry": "Technology / Electronic Signature",
+      "Challenge": "Complicated to standardize content and ensure comprehensive sales onboarding and continuous sales training; High ramp-up time, leading to late time to productivity; Difficult to scale training efforts in line with company's growth; Limited capabilities to monitor training progress and skills acquisition",
+      "Solution": "Use of co-authoring tool to create sales training programs to meet both soft and hard skills needs; Reporting & dashboards allow Sales Enablement teams to drive onboarding progress to achieve ramp-up objectives; Use of coaching solution to assess learners on their pitch skills, provide individual feedback, and assess team's performance",
+      "Results": "90%: Probationary period validated; 82%: Global achievement during ramp-up time; 84%: Avg participation rate since launch"
+    },
+    {
+      "Customer Name": "Zadig & Voltaire",
+      "Industry": "Fashion / Luxury Retail",
+      "Challenge": "Training retail employees in-store with no access to laptop; Training simultaneously employees in different countries and in multiple languages; Quickly train retail employees to keep up with new collections",
+      "Solution": "Use of Globalization solution to create adaptive learning path in several languages; Thanks to Mobile app, employees can quickly train in-store in couple of minutes online and offline; Use of Collaborative Learning capabilities to create learning community by region with thousands of messages and reactions",
+      "Results": "80%: Of learners connected through mobile; 2000: Active users on the platform; >80%: Completion on new collection"
+    },
+    {
+      "Customer Name": "Talent Garden",
+      "Industry": "EdTech / Digital Education",
+      "Challenge": "Content creation used to be country-specific and took lot of time to produce while augmenting cost; No streamlined process for content creation and adaptation, leading to high content management time by Learning Managers (2 hours/week per training session shipped); Need to reinforce their EdTech leader positioning with modern LMS and disruptive training content; Manual approach to tracking & analytics (using google sheets and google forms) requiring significant resources by Learning Managers",
+      "Solution": "Use of co-authoring tool by internal experts to create main content in collaborative and highly efficient manner; More dynamic approach to training thanks to social features and feedback loop, leading to more engagement from both students and faculty; Streamline content tracking & analytics, freeing up time from Learning Managers",
+      "Results": "-9: Workdays per Learning Manager - Annual reduction of time spent on content management (from 2 hours to 30 mins per weekly training); 8.1: Social reactions - Monthly average of social reactions per user; +531: Modules created in 6 months"
+    },
+    {
+      "Customer Name": "SNCF",
+      "Industry": "Transportation / Rail",
+      "Challenge": "Train over 150K employees; >20 internal and independent academies; Non-standardized HRISs (entities use different systems); Large cultural gap between SNCF's employees and corporate learning vision (employees were used to top-down and poorly digitized organization)",
+      "Solution": "5 administrators for group-level L&D team; 1 administrator and 3 authors (avg) for each L&D Business Unit; Partnership with Capgemini for IT integration; 00 man-days spent on functional; 400 man-days spent on IT integration; 50K€ spent on data hosting; 1 FTE for project management; 100 man-days spent on training and coaching enablement",
+      "Results": "20 Academies launched in 10 months; Successfully deployed across 150K+ employees"
+    },
+    {
+      "Customer Name": "Ishida Europe",
+      "Industry": "Manufacturing / Food Packaging Equipment",
+      "Challenge": "Outdated, manually managed LMS resulting in inefficient training records and compliance tracking; High administrative burden (150 hours/month) spent on manual tasks for training assignments, attendance, and record keeping; Challenges in forecasting and updating mandatory H&S certifications",
+      "Solution": "Employees able to join relevant training, increasing classroom fill rates and reducing admin tasks for L&D team, who gained 40 hours per month for strategic activities; Ishida can now generate clear, real-time training reports accessible across teams - allows them to forecast training needs, saving 80 administrative hours monthly; By decentralizing training management, Ishida's H&S team now independently handles their training schedules, attendance, and record-keeping",
+      "Results": "52%: Reduction in time spent on administrative tasks in L&D team; 30%: Increase in compliance rates; 40h: Saved per month with improved reporting in L&D team"
+    },
+    {
+      "Customer Name": "LVMH",
+      "Industry": "Luxury Goods",
+      "Challenge": "LVMH uses SAP SuccessFactors as HCM and LMS; In 2020 training team launched RFP to replace SAP SuccessFactors on learning module which didn't allow team to implement ambitious training strategy at group scale; Training team was limited by: Need to complete SAP SF with multitude of additional solutions (e.g., mobile app); Low learner engagement; Lack of business involvement in training",
+      "Solution": "SAP SuccessFactors and 360Learning presented joint proposition with: 360Learning to improve learner experience, empower experts to create content; SAP SuccessFactors allows for rigorous administrative processes, reliable face-to-face management and centralization of training data",
+      "Results": "LVMH training team ranks SAP SF + 360L as most comprehensive solution on market for large group; 360Learning enables improved learner experience and agile, fast, low-cost content creation; SAP SuccessFactors maintains rigorous administrative processes, good face-to-face management and centralization of training data"
+    },
+    {
+      "Customer Name": "socialbee",
+      "Industry": "Non-Profit / Refugee & Migrant Integration",
+      "Challenge": "Learners with highly diverse backgrounds, skills, and learning needs; In-person training meant long commutes and heavy administrative workloads; Many participants had limited IT and German language skills, requiring platform that was intuitive, multilingual, and mobile-friendly",
+      "Solution": "Scalable content creation using native AI-powered authoring tool; Flexible, personalized learning delivered through multilingual, mobile app; Collaborative learning that promotes knowledge-sharing and brings in expert insights",
+      "Results": "5x: More participants trained simultaneously; 93%: Completion rate (vs. 60% previously); 3x: Learning produced for professional qualification"
+    },
+    {
+      "Customer Name": "Supportworks (Foundation Supportworks & Hello Garage)",
+      "Industry": "Home Services / Franchising",
+      "Challenge": "Onboard and train new and existing Hello Garage franchisees and their employees; Ensure relevant and up-to-date training of new products and resources to drive adoption; Roll out year-long Management Training program",
+      "Solution": "Provide their network ability to create their own courses to supplement training content through co-authoring tool; Monitor learner progress through platform dashboard; Assign learners designated path for learning, specific to their role within company, where they take courses in designated order; Receive feedback on usefulness of content and clarify confusion as it arises",
+      "Results": "87%: Training completion rate; 71: Courses created in first 8 months; 290: Course reactions providing feedback on training content"
+    },
+    {
+      "Customer Name": "Salad & Co",
+      "Industry": "Food & Beverage / Restaurant Chain",
+      "Challenge": "Information loss between restaurants and lack of unified processes and knowledge; Costly and ineffective training: high turnover and in-person format limit consistency and ROI (expensive travel, few employees trained); Unequal access: only those present on training date benefit",
+      "Solution": "Learning paths enable Salad & Co to structure knowledge and process transfer in alignment with operational needs; Restaurants requiring additional support are easily identified thanks to better tracking of completion, success rates, and participation rates; Mobile-training access and self-paced learning thanks to training catalog provide flexibility and autonomy for field teams",
+      "Results": "10k€/year: Saved on Hygiene & Safety Training; +30%: On Customer NPS for restaurants with e-learning completion rate >80%; x10: People trained via platform vs. in-person training"
+    }
+  ]
+}
